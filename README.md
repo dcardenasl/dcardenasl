@@ -1,4 +1,4 @@
-![David Cardenas Lorca — Web, Mobile & Developer Tools](./profile-banner.svg)
+![David Cárdenas — Senior Software Engineer](./Banner%20Para%20LinkedIn%20Desarrollador%20De%20Software%20Moderno%20Negro.png)
 
 **Software developer · Web, mobile & developer tools**
 
