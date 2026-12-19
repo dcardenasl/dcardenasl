@@ -1,4 +1,5 @@
-# David Cardenas Lorca
+![David Cardenas Lorca — Web, Mobile & Developer Tools](./profile-banner.svg)
+
 **Software developer · Web, mobile & developer tools**
 
 I build practical web and mobile applications and tools for developers, working across JavaScript/TypeScript, PHP, Python and React Native.
@@ -9,6 +10,8 @@ I build practical web and mobile applications and tools for developers, working 
 A visual Git client for reading branch and commit history at a glance.
 
 **Tauri v2 · Rust · React** | [Repository](https://github.com/dcardenasl/GitCanvas) · [Releases](https://github.com/dcardenasl/GitCanvas/releases)
+
+![GitCanvas demo showing branch and commit history](https://raw.githubusercontent.com/dcardenasl/dcardenasl/main/demo.gif)
 
 [Watch the demo](https://github.com/dcardenasl/GitCanvas/blob/main/docs/assets/demo.gif)
 
