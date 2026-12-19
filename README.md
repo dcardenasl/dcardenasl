@@ -1,4 +1,4 @@
-![David Cárdenas Lorca — Senior Software Engineer](./profile-banner-lorca.png)
+![David Cárdenas Lorca — Senior Software Engineer](./profile-banner-large.png)
 
 **Software developer · Web, mobile & developer tools**
 
