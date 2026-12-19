@@ -1,8 +1,22 @@
 ![David Cárdenas Lorca — Senior Software Engineer](./profile-banner-large.png)
 
-**Software developer · Web, mobile & developer tools**
+**Senior software engineer · Systems, mobile, web & developer tools**
 
-I build web and mobile applications and developer tools. My public work includes a visual Git client, a CodeIgniter 4 API starter, and a macOS utility for identifying running development servers.
+I design and build software end to end. With more than eight years of experience, I have worked on mobile apps, web platforms, backend services and desktop tools, from architecture and data integrations to user interfaces and automation.
+
+My work spans offline mobile workflows, ticketing and kiosks, healthcare, insurance, logistics and business platforms. I have worked in software architecture, tech lead and product engineering roles.
+
+I can help bring new projects from architecture to implementation, evolve existing systems, and build APIs, mobile apps and desktop tools.
+
+**What I work on**
+
+**Mobile:** React Native, Expo, TypeScript and offline-first workflows.
+
+**Backend & web:** PHP (CodeIgniter, Laravel), Node.js, Java/Spring Boot, REST and GraphQL.
+
+**Desktop & systems:** Rust, Tauri and macOS tools.
+
+**Data & automation:** Python, SQL and MCP-based integrations.
 
 **Explore:** [GitCanvas](#gitcanvas) · [CI4 API Starter](#codeigniter-4-api-starter) · [DevPorts](#devports) · [Contact](#explore--contact)
 
