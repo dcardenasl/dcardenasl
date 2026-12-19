@@ -32,7 +32,7 @@ A macOS menu-bar app and CLI to see which project owns a running server and avoi
 
 **Rust · Tauri · React** | [Development branch](https://github.com/dcardenasl/DevPorts/tree/dev)
 
-![DevPorts v7 demo with example data](https://raw.githubusercontent.com/dcardenasl/DevPorts/dev/docs/devports-demo-v7.gif)
+![DevPorts v7 demo with example data](https://raw.githubusercontent.com/dcardenasl/DevPorts/dev/docs/devports-demo-v7-gifski.gif)
 
 *Excerpt from an October 2026 v7 editorial demo; the interface may have changed.*
 
