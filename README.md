@@ -22,6 +22,11 @@ An opinionated REST API starting point with DTO-first scaffolding, JWT, RBAC, do
 
 **PHP · CodeIgniter 4** | [Getting started](https://github.com/dcardenasl/ci4-api-starter/blob/main/GETTING_STARTED.md)
 
+![Swagger UI demo with example data](https://raw.githubusercontent.com/dcardenasl/ci4-api-starter/main/docs/ci4-demo-gifski-960.gif)
+
+*Swagger UI demo with example data (version shown: 2.2.2); no live API call is shown.*
+
+
 ### [DevPorts](https://github.com/dcardenasl/DevPorts/tree/dev)
 A macOS menu-bar app and CLI to see which project owns a running server and avoid duplicates. **In testing; no release published yet.**
 
