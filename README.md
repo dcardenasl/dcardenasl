@@ -24,9 +24,9 @@ I can help bring new projects from architecture to implementation, evolve existi
 
 ## AI-assisted software factories
 
-I design and build AI-assisted systems for software delivery, combining specialized agents, reusable skills and playbooks, automated checks and human oversight. I adapt these workflows for tools such as Claude Code and Codex.
+I design and build AI-assisted systems for software delivery, combining specialized agents, reusable skills and playbooks, automated checks and human oversight. I work with Antigravity, Claude Code, Codex and ChatGPT across different AI-assisted workflows.
 
-**DCL OS** is a software factory I built to coordinate work across projects, with roles for planning, architecture, implementation and QA, plus process checks and human approval for irreversible actions. Its ChatGPT integration supports portfolio review with source citations, dates and explicit missing data.
+**DCL OS** is a software factory I built to coordinate work across projects, with roles for planning, architecture, implementation and QA, plus process checks and human approval for irreversible actions.
 
 ## Selected work
 
