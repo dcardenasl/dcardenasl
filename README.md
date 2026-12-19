@@ -1,8 +1,10 @@
-![David Cárdenas — Senior Software Engineer](./Banner%20Para%20LinkedIn%20Desarrollador%20De%20Software%20Moderno%20Negro.png)
+![David Cárdenas Lorca — Senior Software Engineer](./profile-banner-lorca.png)
 
 **Software developer · Web, mobile & developer tools**
 
-I build practical web and mobile applications and tools for developers, working across JavaScript/TypeScript, PHP, Python and React Native.
+I build web and mobile applications and developer tools. My public work includes a visual Git client, a CodeIgniter 4 API starter, and a macOS utility for identifying running development servers.
+
+**Explore:** [GitCanvas](#gitcanvas) · [CI4 API Starter](#codeigniter-4-api-starter) · [DevPorts](#devports) · [Contact](#explore--contact)
 
 ## Selected work
 
