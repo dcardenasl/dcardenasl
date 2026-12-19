@@ -18,7 +18,15 @@ I can help bring new projects from architecture to implementation, evolve existi
 
 **Data & automation:** Python, SQL and MCP-based integrations.
 
+**AI & agentic systems:** AI-assisted software factories, specialized agents and workflow automation.
+
 **Explore:** [GitCanvas](#gitcanvas) · [CI4 API Starter](#codeigniter-4-api-starter) · [DevPorts](#devports) · [Contact](#explore--contact)
+
+## AI-assisted software factories
+
+I design and build AI-assisted systems for software delivery, combining specialized agents, reusable skills and playbooks, automated checks and human oversight. I adapt these workflows for tools such as Claude Code and Codex.
+
+**DCL OS** is a software factory I built to coordinate work across projects, with roles for planning, architecture, implementation and QA, plus process checks and human approval for irreversible actions. Its ChatGPT integration supports portfolio review with source citations, dates and explicit missing data.
 
 ## Selected work
 
